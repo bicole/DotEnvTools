@@ -12,6 +12,14 @@ This project follows a pragmatic versioning approach:
 
 ---
 
+## [0.9.1](https://github.com/bicole/DotEnvTools/compare/v0.9.0...v0.9.1) (2026-12-05)
+
+
+### Continuous Integration
+
+* add CI aggregator job for branch protection status check ([11de13c](https://github.com/bicole/DotEnvTools/commit/11de13c98bb8731ec6c6e625119cf9691e39baa8))
+* **release:** add release-please PR rebase check and auto-merge workflow ([82cb913](https://github.com/bicole/DotEnvTools/commit/82cb913b130a7b4af107098b765b7b9d80b3e7ac))
+
 ## [0.9.0](https://github.com/bicole/DotEnvTools/compare/v0.8.18...v0.9.0) (2026-11-29)
 
 
