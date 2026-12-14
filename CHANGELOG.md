@@ -12,6 +12,13 @@ This project follows a pragmatic versioning approach:
 
 ---
 
+## [0.9.2](https://github.com/bicole/DotEnvTools/compare/v0.9.1...v0.9.2) (2026-12-14)
+
+
+### Continuous Integration
+
+* **release:** assign bicole as reviewer on release PRs ([6c95e67](https://github.com/bicole/DotEnvTools/commit/6c95e67c236b7435d6bc8975d269fd3f7f288652))
+
 ## [0.9.1](https://github.com/bicole/DotEnvTools/compare/v0.9.0...v0.9.1) (2026-12-05)
 
 
